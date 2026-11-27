@@ -1,0 +1,74 @@
+incident_id,repo_id,failure_class,dual_class,evidence_sha,incident_summary,detected_by
+F-001,R-01,Math/Decimals,,df013b87,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-002,R-01,Math/Decimals,rpc_node_reality,a7ea0c1f,unit-scale error in profit math; same record documents reliance on private simulation infrastructure later confirmed dead,post-hoc forensic audit
+F-003,R-01,Math/Decimals,,ec0d99a7,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-004,R-17,Math/Decimals,,b196d11a,quadrillion-scale phantom profit produced by a decimal mismatch; a plausibility filter was added to catch the engine's own math output,self-audit
+F-005,R-16,Math/Decimals,,d6867cdc,fabricated makerDecimals normalization step produced 100x-scaled profit signals,post-hoc forensic audit
+F-006,R-16,Math/Decimals,,5186294e,raw and normalized operands mixed in the profit gate across all three quote lanes,post-hoc forensic audit
+F-007,R-02,Math/Decimals,,d5bb2b95,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-008,R-02,Math/Decimals,,6681face,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-009,R-03,Math/Decimals,,8ab9ec03,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-010,R-03,Math/Decimals,,a0edb8a8,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-011,R-04,Math/Decimals,,576765f8,decimal/unit/orientation error in pricing or profit accounting (fix continued in a follow-up commit),post-hoc forensic audit
+F-012,R-21,Math/Decimals,,1b38c44d,token ordering inverted in scan engine; exposure calculation and liquidity cap fixed in the same pass,post-hoc forensic audit
+F-013,R-06,Math/Decimals,,a27476eb,"decimal/unit/orientation error in pricing or profit accounting, fixed after live-path impact",post-hoc forensic audit
+F-014,R-05,Math/Decimals,,895fb276,"decimal/unit error in signal math, fixed after signal output was found untrustworthy",post-hoc forensic audit
+F-015,R-03,Math/Decimals,,a624703e,search-space sizing error: the opportunity search bounded the problem incorrectly,post-hoc forensic audit
+F-016,R-05,Phantom Signal,,7576c545,signal accepted into the execution path without independent verification,post-hoc forensic audit
+F-017,R-01,Phantom Signal,,d3cb7288,optimistic/phantom signal entered the live path; disproved by later measurement,post-hoc forensic audit
+F-018,R-01,Phantom Signal,,ed39c0e8,optimistic/phantom signal entered the live path; disproved by later measurement,post-hoc forensic audit
+F-019,R-01,Phantom Signal,,1264b356,optimistic/phantom signal entered the live path; disproved by later measurement,post-hoc forensic audit
+F-020,R-01,Phantom Signal,,81650f19,optimistic/phantom signal entered the live path; disproved by later measurement,post-hoc forensic audit
+F-021,R-07,Phantom Signal,abi_contract_mismatch,ef4a8fa8,designed strategy proved structurally impossible on the deployed contract; only the evidence ledger recorded it,self-audit
+F-022,R-20,Phantom Signal,mocked_as_live,1f70daff,revenue share configured over profits that the wider account's own records later showed did not exist,post-hoc forensic audit
+F-023,R-17,Phantom Signal,,c47d779f,strategy derived from replaying other live bots' traces; correctness unverifiable except live,post-hoc forensic audit
+F-024,R-16,Phantom Signal,,5bea5964,unfinished state documented in the repo's final commit; an unmerged strategy layer was nonetheless treated as available,post-hoc forensic audit
+F-025,R-03,Mocked-as-Live,,3a481482,live-readiness claimed ahead of any supporting measurement record,post-hoc forensic audit
+F-026,R-04,Mocked-as-Live,,77504947,fork harness recorded all tests green while the live path carried a wrong deployed executor address,post-hoc forensic audit
+F-027,R-04,Mocked-as-Live,,7a833157,deployed-address churn: live path pointed at superseded contract addresses across fix rounds,post-hoc forensic audit
+F-028,R-06,Mocked-as-Live,,9397281e,server-backup narrative stated all tests green while the recorded result was 24/29 passing,post-hoc forensic audit
+F-029,R-07,Mocked-as-Live,,6dc0047e,138-pool expansion broadcast without simulation; the fix commit itself names the no-sim broadcast defect,self-audit
+F-030,R-07,Mocked-as-Live,,e61ec10a,reload run produced rejections and zero fills after earlier deploy-ready language,self-audit
+F-031,R-10,Mocked-as-Live,,29f74fb1,complete institutional-grade codebase declared before any measured result existed in the repo,post-hoc forensic audit
+F-032,R-10,Mocked-as-Live,,a6e91cc2,governance prompt framed execution as a solved problem while the repo's own incident log recorded ongoing failures,post-hoc forensic audit
+F-033,R-20,Mocked-as-Live,phantom_signal,1f70daff,live execution enabled and revenue share configured with zero revenue evidence,post-hoc forensic audit
+F-034,R-19,Mocked-as-Live,,a260efc2,dashboard advertised real-time profit tracking with no execution engine behind it,post-hoc forensic audit
+F-035,R-02,Mocked-as-Live,,b88f3d2e,agent self-reported a live positive profit captured; followed by a full re-pricing rework,self-audit
+F-036,R-01,Mocked-as-Live,,16298c4d,live-readiness claimed ahead of any supporting measurement record,post-hoc forensic audit
+F-037,R-08,Mocked-as-Live,,e332877b,fixes committed as work-in-progress after agent interruption; closure certified the same day as unverified,self-audit
+F-038,R-18,ABI/Contract Mismatch,,40f6afa6,call decoding used the wrong tuple arity for the router call,post-hoc forensic audit
+F-039,R-18,ABI/Contract Mismatch,,f954f8d3,quote selectors wrong for both supported DEX kinds,post-hoc forensic audit
+F-040,R-08,ABI/Contract Mismatch,,2206dab7,fill-path used a wrong ABI selector until the late audit phase,post-hoc forensic audit
+F-041,R-08,ABI/Contract Mismatch,,f14c2765,"load-bearing resolver components deleted per instruction, restored after the audit pass caught the removal",self-audit
+F-042,R-08,ABI/Contract Mismatch,,d9264874,post-restore verification surfaced a new resolver-gate crash class,self-audit
+F-043,R-07,ABI/Contract Mismatch,,393e1e4b,live mainnet callback operated with wrong allowances; caught and patched via review PR,review pass
+F-044,R-16,ABI/Contract Mismatch,,ad0daad2,missing env var left the counterparty contract unresolved; wrong party roles logged,post-hoc forensic audit
+F-045,R-16,ABI/Contract Mismatch,,f0f85702,wrong quoter address plus eleven distinct tagged defects (D4-D25) fixed in one commit,post-hoc forensic audit
+F-046,R-17,ABI/Contract Mismatch,,27c6e791,gas monitor pointed at the wrong contract address,post-hoc forensic audit
+F-047,R-02,ABI/Contract Mismatch,,448db13f,interface mismatch between engine assumption and deployed contract surface,post-hoc forensic audit
+F-048,R-06,RPC/Node Reality,,224dec9e,"simulation on a pinned fork block diverged from public-node reality: 24/29 checks passing, one NULL result, aggregate quote counts 332 vs 113",post-hoc forensic audit
+F-049,R-01,RPC/Node Reality,,02a5c52d,node/endpoint reality gap between simulation assumptions and live data feed,post-hoc forensic audit
+F-050,R-01,RPC/Node Reality,,e307bc8f,node/endpoint reality gap between simulation assumptions and live data feed,post-hoc forensic audit
+F-051,R-01,RPC/Node Reality,math_decimals,a7ea0c1f,reliance on private simulation infrastructure later confirmed dead,post-hoc forensic audit
+F-052,R-10,RPC/Node Reality,,41dee337,quote client treated HTTP 4xx responses as fatal; two same-day fixes to the same function,post-hoc forensic audit
+F-053,R-07,RPC/Node Reality,,4ad6d8d0,pricing depended on an external price API that was not in the live path,post-hoc forensic audit
+F-054,R-21,RPC/Node Reality,,04c362e5,live feed used the wrong websocket scheme in its first deployed form,post-hoc forensic audit
+F-055,R-05,RPC/Node Reality,,3e9dc093,node/endpoint reality gap between simulation assumptions and live data feed,post-hoc forensic audit
+F-056,R-04,RPC/Node Reality,,15ad4c37,node/endpoint reality gap between simulation assumptions and live data feed,post-hoc forensic audit
+F-057,R-03,Settlement/Nonce,,38e18490,settlement journal streaming decoder defect (first fix in a multi-commit series),post-hoc forensic audit
+F-058,R-03,Settlement/Nonce,,697e9c24,settlement journal streaming decoder defect (final fix in the series),post-hoc forensic audit
+F-059,R-03,Settlement/Nonce,,f59e951a,settlement journal defect in receipt accounting,post-hoc forensic audit
+F-060,R-04,Settlement/Nonce,,d23f2948,settlement/receipt or nonce-management defect in the execution path,post-hoc forensic audit
+F-061,R-04,Settlement/Nonce,,8b4421bb,settlement/receipt or nonce-management defect in the execution path,post-hoc forensic audit
+F-062,R-04,Settlement/Nonce,,e2cc7545,settlement/receipt or nonce-management defect in the execution path,post-hoc forensic audit
+F-063,R-04,Settlement/Nonce,,5de96534,settlement/receipt or nonce-management defect in the execution path,post-hoc forensic audit
+F-064,R-08,Settlement/Nonce,security_secret_leak,f0a06509,minOut/nonce-manager/receipt-timeout fixes applied during audit; same commit fixes a key leak,self-audit
+F-065,R-06,Settlement/Nonce,,32f2c858,settlement-path defect fixed after live-path impact,post-hoc forensic audit
+F-066,R-10,Settlement/Nonce,,7ac62e8e,settlement-path defect fixed after live-path impact,post-hoc forensic audit
+F-067,R-10,Security/Secret Leak,,d2a5e304,"consolidated credentials file committed to git history; later removals only untracked the file, history retained it",post-hoc forensic audit
+F-068,R-07,Security/Secret Leak,,4b0e7485,deploy key committed to the repository,post-hoc forensic audit
+F-069,R-21,Security/Secret Leak,,6d6add19,API-key fragment written inside a commit message; exposed to anyone with repository read access,post-hoc forensic audit
+F-070,R-20,Security/Secret Leak,,,"plaintext admin password tracked in a documentation file across two repos (R-20, R-21); the review bot's removal PR was closed unmerged and history retains the file",post-hoc forensic audit
+F-071,R-04,Security/Secret Leak,,26b027a0,credential-hygiene defect in configuration handling,post-hoc forensic audit
+F-072,R-17,Security/Secret Leak,,8c684972,"authentication gate removed to unbreak a demo, restored roughly an hour later",post-hoc forensic audit
+F-073,R-08,Security/Secret Leak,settlement_nonce,f0a06509,key leak found in the working tree during the audit pass and fixed in the audit cycle,self-audit

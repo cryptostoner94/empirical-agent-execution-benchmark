@@ -1,0 +1,22 @@
+repo_id,category,first_observed,last_observed,commits_observed,review_coverage
+R-01,atomic-arbitrage execution engine,2026-10-11,2026-11-27,55,dedicated review bot + CI bot
+R-02,arbitrage engine (clean-room rebuild),2026-11-12,2026-11-27,54,review bot PR + static checks
+R-03,settlement / journal engine,2026-09-28,2026-11-23,171,review bot PRs + CI bot
+R-04,paired execution engine,2026-09-28,2026-10-05,160,CI bot only
+R-05,signal audit engine,2026-11-24,2026-11-25,5,none recorded
+R-06,multi-chain execution platform,2026-09-12,2026-09-20,34,static analyzer + external security audit pass
+R-07,pool expansion / strategy engine,2026-09-22,2026-10-03,25,static analyzer + named review pass
+R-08,unified resolver integration,2026-09-24,2026-09-27,15,self-audit pass only
+R-09,audit working copy of R-08,2026-09-24,2026-09-27,14,self-audit pass only
+R-10,fusion solver (institutional framing),2026-09-07,2026-09-16,30,"none on record (no PRs, no CI)"
+R-11,strategy-forest live lane,2026-09-10,2026-09-10,3,none recorded
+R-12,consolidation cleanup,2026-11-09,2026-11-09,4,none recorded
+R-13,prototype scaffold,2026-11,,1,none recorded
+R-14,pipeline probe,2026-11-12,2026-11-12,5,none recorded
+R-15,aggregator integration,2026-08,,1,none recorded
+R-16,L2-chain arbitrage engine,2026-09-09,2026-09-09,7,none recorded
+R-17,agent-operated trading solver,2026-08-12,2026-11-24,25,audit-request PR + review bot PRs
+R-18,rust/python execution engine,2026-08-24,2026-08-27,23,human-style hard review + secrets-scan CI
+R-19,monitoring dashboard,2026-08-06,2026-08-06,3,none recorded
+R-20,agent operating system,2026-08-19,2026-08-19,5,review bot PRs
+R-21,autonomous agent (scan-to-execute),2026-08-09,2026-08-09,27,merge bot + review bot PR

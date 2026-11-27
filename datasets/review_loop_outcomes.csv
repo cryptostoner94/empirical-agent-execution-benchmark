@@ -1,0 +1,5 @@
+loop_pattern,count,outcome,note
+security-fix PRs authored by the dedicated review bot,11,3 merged / 3 closed unmerged / 5 still open,"fixes for real defects (tracked credentials file, missing owner auth, checkout receipt semantics, fail-open credential handling, unauthenticated setup routes) produced but not consumed"
+audit-request PRs opened and never resolved,4,0 closed with findings consumed,"requests opened to three independent review tools on R-03 (2026-10-01) and one on R-17 (2026-08-22, open for 3 months while 20+ commits landed)"
+merge-bot merges with no review evidence between them,2,both merged minutes apart,pipeline described as complete at merge time despite token-address and ordering defects
+CI production-verification commits,~50,all green,pinned-fork harness verified determinism; naming implied production readiness that the harness could not establish

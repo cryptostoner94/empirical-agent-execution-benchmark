@@ -1,0 +1,11 @@
+result_id,repo_id,experiment,samples,positive_outcomes,headline_result,evidence_form
+NR-01,R-01,repeated-cycle execution test on live-quoted routes,60,0,no positive cycle observed,dated evidence record
+NR-02,R-01,end-to-end quote-to-settle round-trips against live quotes,210,0,best cycle -2.5 bps; fee-inclusive accounting turned every cycle negative,dated evidence record
+NR-03,R-01,candidate scan across recorded coverage window,668,0,no qualifying positive candidate,dated evidence record
+NR-04,R-05,pinned-block signal audit,61,0,"47 negative at pinned block, 14 degenerate single-pool, 0 actionable",audit record + regression test
+NR-05,R-07,phase-2 reload run,1 run,0 fills,"sim rejections, zero fills",evidence ledger
+NR-06,R-07,live quote campaign on expanded coverage,multiple,0,quotes persistently negative across added pools,evidence ledger
+NR-07,R-07,unit-test suite vs market reality,111,0 fills,"111/111 tests passed while the live path produced zero fills; the suite measured contract correctness, the ledger measured market reality",test record + ledger
+NR-08,R-06,fork-simulation vs public-node comparison,29 checks,n/a,24/29 passing on pinned fork block; one NULL at the pinned block; aggregate quote counts 332 (sim path) vs 113 (public node),forensic note
+NR-09,R-01/R-03/R-04,CI production-verification records on pinned fork harness,~50 green runs,n/a,green CI recorded continuously during the same window the live path carried open defects (false-green pattern),CI commit stream
+NR-10,R-07,static analyzer run,1 run,n/a,0 HIGH / 0 MEDIUM findings while a wrong-allowance live callback and a no-simulation broadcast path existed in the same repo (category blind spot),recorded analyzer output
